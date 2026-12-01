@@ -4,7 +4,7 @@ Use this guide to understand the VR30 controls in the tuner definition set and h
 
 ## Match the definition to the ROM
 
-Choose the XML whose filename matches the calibration ID, such as `6HM8C.xml`. Match the calibration ID and full factory-file SHA256 in `candidate_index.json`; the filename alone is not proof of compatibility. A read exported with a different length or address range needs its own mapping confirmation.
+Choose the XML whose filename matches the calibration ID, such as `6HM8C.xml`. Verify the full factory-file SHA-256 against [factory-roms.tsv](factory-roms.tsv). These definitions use addresses from a full 2 MiB ROM image.
 
 These remain candidate definitions. An exact file match establishes the intended calibration mapping; it does not establish how a change behaves on a particular vehicle. Retain the original file as the comparison baseline.
 
@@ -73,9 +73,15 @@ The oil blend uses model capacity below Start and reaches the oil-protection cur
 
 Cooling fan stages and speed bands choose discrete duty cells. Lower turn-on temperatures engage a stage sooner, while positive hysteresis retains it farther into falling temperature. The duty tables request a percentage; other demands can override it, and the percentage is not measured fan RPM. Normal and alternate are software states rather than confirmed named driving modes.
 
+## Diagnostic trouble codes
+
+In **Diagnostic Trouble Codes**, open the folder for the code prefix. For example, P0300 appears under **P03xx**. When a code has multiple records, labels such as **[1/3]** identify each occurrence in ROM order. Some entries show only the code.
+
+Each **Accept diagnostic results** switch controls one record. Clearing it blocks new pass and fault results for that record. Checking it restores the factory record mode. Some modes also require a separate ECU setting before they accept results. Previously stored faults can persist, and the underlying monitor and engine protections can continue to run.
+
 ## Map reference
 
-The descriptions below match the text used in the tuner XML. Names refer to the tuner set; the separate function guide records their source names and technical references.
+The names and descriptions below match the calibration tables in RomRaider.
 
 ## Fuel Targets
 

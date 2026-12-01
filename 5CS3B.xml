@@ -742,6 +742,1983 @@
       <scaling base="Speed mph (x*0.621371192)" to_byte="x/0.621371192" />
       <description>Sets how far speed may fall below a band-entry threshold before the active band releases. A larger positive value retains the higher band farther into falling speed; a smaller value narrows that gap. Initial entry on rising speed is unchanged. The fan-duty effect depends on the selected rows, and other fan demands can override it.</description>
     </table>
+    <table type="BitwiseSwitch" name="P0500 - Vehicle Speed Sensor Malfunction" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x0116B3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1217 - Engine Coolant Temperature" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x0116BF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0605 [1/5] - Internal Control Module Read Only Memory (ROM) Error" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0116CB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1148 - Closed Loop, Bank 1" category="Diagnostic Trouble Codes//P11xx" storagetype="uint8" userlevel="3" storageaddress="0x0116D7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1168 - Closed Loop, Bank 2" category="Diagnostic Trouble Codes//P11xx" storagetype="uint8" userlevel="3" storageaddress="0x0116E3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1212 - ABS/TCS Communication Line" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x0116EF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P062F" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0116FB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U0100 - Lost Communication With ECM/PCM A" category="Diagnostic Trouble Codes//U01xx" storagetype="uint8" userlevel="3" storageaddress="0x011707">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P010C" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011713">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P010D" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01171F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0306 - Cylinder 6 Misfire Detected" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x01172B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0305 - Cylinder 5 Misfire Detected" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x011737">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0304 - Cylinder 4 Misfire Detected" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x011743">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0303 - Cylinder 3 Misfire Detected" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x01174F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0302 - Cylinder 2 Misfire Detected" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x01175B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0301 - Cylinder 1 Misfire Detected" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x011767">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0300 - Random/Multiple Cylinder Misfire Detected" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x011773">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0420 - Catalyst System Efficiency Below Threshold (Bank 1)" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x01177F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0430 - Catalyst System Efficiency Below Threshold (Bank 2)" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x01178B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0125 - Insufficient Coolant Temperature for Closed Loop Fuel Control" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011797">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0850 - Park/Neutral Switch Input Circuit" category="Diagnostic Trouble Codes//P08xx" storagetype="uint8" userlevel="3" storageaddress="0x0117A3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0443 [1/2] - Evaporative Emission Control System Purge Control Valve Circuit Malfunction" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x0117AF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0705 - Transmission Range Sensor Circuit malfunction (PRNDL Input)" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x0117BB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0720 - Output Speed Sensor Circuit Malfunction" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x0117C7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0731 - Gear 1 Incorrect ratio" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x0117D3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0732 - Gear 2 Incorrect ratio" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x0117DF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0733 - Gear 3 Incorrect ratio" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x0117EB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0734 - Gear 4 Incorrect ratio" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x0117F7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0744 - Torque Converter Clutch Circuit Intermittent" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x011803">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0750 - Shift Solenoid A Malfunction" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x01180F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1734" category="Diagnostic Trouble Codes//P17xx" storagetype="uint8" userlevel="3" storageaddress="0x01181B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0740 - Torque Converter Clutch Circuit Malfunction" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x011827">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0745 - Pressure Control Solenoid Malfunction" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x011833">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0710 - Transmission Fluid Temperature Sensor Circuit Malfunction" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x01183F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1220 - Fuel pump control module – circuit malfunction" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x01184B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1610 - Ignition key/engine control module (ECM) – malfunction" category="Diagnostic Trouble Codes//P16xx" storagetype="uint8" userlevel="3" storageaddress="0x011857">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1611 - Immobilizer control module/engine control module (ECM) – coding" category="Diagnostic Trouble Codes//P16xx" storagetype="uint8" userlevel="3" storageaddress="0x011863">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1612 - Immobilizer control module/engine control module (ECM) communication – malfunction" category="Diagnostic Trouble Codes//P16xx" storagetype="uint8" userlevel="3" storageaddress="0x01186F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1613 - Engine control module (ECM), immobilizer function – internal failure" category="Diagnostic Trouble Codes//P16xx" storagetype="uint8" userlevel="3" storageaddress="0x01187B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1614 - Immobilizer control module/module coding plug communication – no signal" category="Diagnostic Trouble Codes//P16xx" storagetype="uint8" userlevel="3" storageaddress="0x011887">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1615 - Ignition key/immobilizer control module communication – malfunction" category="Diagnostic Trouble Codes//P16xx" storagetype="uint8" userlevel="3" storageaddress="0x011893">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0443 [2/2] - Evaporative Emission Control System Purge Control Valve Circuit Malfunction" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x01189F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0448 - Evaporative Emission Control System Vent Control Circuit Shorted" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x0118AB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0455 - Evaporative Emission Control System Leak Detected (gross leak)" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x0118B7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0075 - Intake Valve Control Solenoid Circuit (Bank 1)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0118C3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0081 - Intake Valve Control Solenoid Circuit (Bank 2)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0118CF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1800" category="Diagnostic Trouble Codes//P18xx" storagetype="uint8" userlevel="3" storageaddress="0x0118DB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0190" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0118E7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0090 - Fuel Pressure Regulator A Control Circuit/Open" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0118F3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1801" category="Diagnostic Trouble Codes//P18xx" storagetype="uint8" userlevel="3" storageaddress="0x0118FF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0078 - Exhaust Valve Control Solenoid Circuit Bank 1" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x01190B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0084 - Exhaust Valve Control Solenoid Circuit Bank 2" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x011917">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0461 - Fuel Level Sensor Circuit Range/Performance" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x011923">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0460 - Fuel Level Sensor Circuit Malfunction" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x01192F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0340 [1/6] - Camshaft Position Sensor Circuit Malfunction (Bank 1)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x01193B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0340 [2/6] - Camshaft Position Sensor Circuit Malfunction (Bank 1)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x011947">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0335 [1/6] - Crankshaft Position Sensor A Circuit Malfunction" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x011953">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0335 [2/6] - Crankshaft Position Sensor A Circuit Malfunction" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x01195F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0335 [3/6] - Crankshaft Position Sensor A Circuit Malfunction" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x01196B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P062B [1/4]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011977">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P062B [2/4]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011983">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P062B [3/4]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x01198F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P062D" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x01199B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2008 - Intake Manifold Runner Control Circuit/Open Bank 1" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x0119A7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0550 - Power Steering Pressure Sensor Circuit Malfunction" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x0119B3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P060A [1/5]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0119BF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [1/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0119CB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P060A [2/5]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0119D7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P060A [3/5]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0119E3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U1000 [1/2] - CAN Communication Fault" category="Diagnostic Trouble Codes//U10xx" storagetype="uint8" userlevel="3" storageaddress="0x0119EF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P060B" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0119FB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [2/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011A07">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0206" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x011A13">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0205" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x011A1F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0204" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x011A2B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0203" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x011A37">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0202" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x011A43">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0201" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x011A4F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1806" category="Diagnostic Trouble Codes//P18xx" storagetype="uint8" userlevel="3" storageaddress="0x011A5B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0604 [1/4]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011A67">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2004 - Intake Manifold Runner Control Stuck Open Bank 1" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x011A73">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U1000 [2/2] - CAN Communication Fault" category="Diagnostic Trouble Codes//U10xx" storagetype="uint8" userlevel="3" storageaddress="0x011A7F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2014 [1/2]" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x011A8B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0607 [1/5]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011A97">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2101 [1/2] - Electric Throttle Control Function" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x011AA3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [3/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011AAF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [4/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011ABB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [5/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011AC7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2101 [2/2] - Electric Throttle Control Function" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x011AD3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [6/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011ADF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1700" category="Diagnostic Trouble Codes//P17xx" storagetype="uint8" userlevel="3" storageaddress="0x011AEB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [7/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011AF7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [8/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011B03">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [9/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011B0F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [10/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011B1B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [11/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011B27">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1720 - Vehicle Speed Sensor - Automatic Transmission Output" category="Diagnostic Trouble Codes//P17xx" storagetype="uint8" userlevel="3" storageaddress="0x011B33">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1715 - Input Speed Sensor (Turbine Revolution Sensor)" category="Diagnostic Trouble Codes//P17xx" storagetype="uint8" userlevel="3" storageaddress="0x011B3F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1805 [1/2] - Brake Switch/Circuit 2" category="Diagnostic Trouble Codes//P18xx" storagetype="uint8" userlevel="3" storageaddress="0x011B4B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P010A" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011B57">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0555" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x011B63">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2119 [1/3] - Electric Throttle Control Actuator" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x011B6F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2119 [2/3] - Electric Throttle Control Actuator" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x011B7B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2119 [3/3] - Electric Throttle Control Actuator" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x011B87">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0603 [1/4] - Internal Control Module Keep Alive Memory (KAM) Error" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011B93">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0607 [2/5]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011B9F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [12/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011BAB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0605 [2/5] - Internal Control Module Read Only Memory (ROM) Error" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011BB7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0604 [2/4]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011BC3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [13/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011BCF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P060A [4/5]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011BDB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P060A [5/5]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011BE7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0603 [2/4] - Internal Control Module Keep Alive Memory (KAM) Error" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011BF3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0603 [3/4] - Internal Control Module Keep Alive Memory (KAM) Error" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011BFF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0604 [3/4]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011C0B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0604 [4/4]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011C17">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1140 [1/2] - Camshaft variable valve timing sensor – bank 1 – range/performance problem" category="Diagnostic Trouble Codes//P11xx" storagetype="uint8" userlevel="3" storageaddress="0x011C23">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1145 [1/2] - Camshaft variable valve timing sensor – bank 2 – range/performance problem" category="Diagnostic Trouble Codes//P11xx" storagetype="uint8" userlevel="3" storageaddress="0x011C2F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1140 [2/2] - Camshaft variable valve timing sensor – bank 1 – range/performance problem" category="Diagnostic Trouble Codes//P11xx" storagetype="uint8" userlevel="3" storageaddress="0x011C3B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1145 [2/2] - Camshaft variable valve timing sensor – bank 2 – range/performance problem" category="Diagnostic Trouble Codes//P11xx" storagetype="uint8" userlevel="3" storageaddress="0x011C47">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [14/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011C53">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [15/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011C5F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1564 [1/2] - ASCD Steering Switch" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x011C6B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1572 - ASCD Brake Switch" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x011C77">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1574 - ASCD Vehicle Speed Sensor" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x011C83">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1568 - ICC (Intelligent Cruise Control)" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x011C8F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [16/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x011C9B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U1001 - CAN Communication Line" category="Diagnostic Trouble Codes//U10xx" storagetype="uint8" userlevel="3" storageaddress="0x011CA7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0345 [1/6] - Camshaft Position Sensor 'A' Circuit (Bank 2)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x011CB3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0345 [2/6] - Camshaft Position Sensor 'A' Circuit (Bank 2)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x011CBF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0131 - O2 Sensor Circuit Low Voltage (Bank 1 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011CCB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0132 - O2 Sensor Circuit High Voltage (Bank 1 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011CD7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2096 - Post Catalyst Fuel Trim System Too Lean Bank 1" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x011CE3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2097 - Post Catalyst Fuel Trim System Too Rich Bank 1" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x011CEF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0130 [1/2] - O2 Sensor Circuit Malfunction (Bank 1 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011CFB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0151 - O2 Sensor Circuit Low Voltage (Bank 2 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011D07">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0152 - O2 Sensor Circuit High Voltage (Bank 2 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011D13">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2098 - Post Catalyst Fuel Trim System Too Lean Bank 2" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x011D1F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2099 - Post Catalyst Fuel Trim System Too Rich Bank 2" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x011D2B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0150 [1/2] - O2 Sensor Circuit Malfunction (Bank 2 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011D37">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0717 - Input/Turbine Speed Sensor Circuit No Signal" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x011D43">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1730 - Automatic Transmission Interlock" category="Diagnostic Trouble Codes//P17xx" storagetype="uint8" userlevel="3" storageaddress="0x011D4F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0700 - Transmission Control System Malfunction" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x011D5B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0106 [1/2]" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011D67">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1233 [1/2] - Electronic throttle control – performance" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x011D73">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0506 - Idle Control System RPM Lower Than Expected" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x011D7F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0507 - Idle Control System RPM Higher Than Expected" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x011D8B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0139 [1/2] - O2 Sensor Circuit Slow Response (Bank 1 Sensor 2)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011D97">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0159 [1/2] - O2 Sensor Circuit Slow Response (Bank 2 Sensor 2)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011DA3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2270" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x011DAF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2272" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x011DBB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2271" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x011DC7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2273" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x011DD3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2A01" category="Diagnostic Trouble Codes//P2Axx" storagetype="uint8" userlevel="3" storageaddress="0x011DDF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2A04" category="Diagnostic Trouble Codes//P2Axx" storagetype="uint8" userlevel="3" storageaddress="0x011DEB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0038 - Heated O2 Sensor Heater Control Circuit High (Bank 1 Sensor 2)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x011DF7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0058 - Heated O2 Sensor Heater Control Circuit High (Bank 2 Sensor 2)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x011E03">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0037 [1/2] - Heated O2 Sensor Heater Control Circuit Low (Bank 1 Sensor 2)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x011E0F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0057 [1/2] - Heated O2 Sensor Heater Control Circuit Low (Bank 2 Sensor 2)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x011E1B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0327 - Knock Sensor 1 Circuit Low Input (Bank 1 or Single Sensor)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x011E27">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0328 - Knock Sensor 1 Circuit High Input (Bank 1 or Single Sensor)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x011E33">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0332 - Knock Sensor 2 Circuit Low Input (Bank 2)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x011E3F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0333 - Knock Sensor 2 Circuit High Input (Bank 2)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x011E4B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0101 [1/3] - Mass or Volume Air Flow Circuit Range/Performance Problem" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011E57">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0102 - Mass or Volume Air Flow Circuit Low Input" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011E63">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0103 - Mass or Volume Air Flow Circuit High Input" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011E6F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0350 - Ignition Coil Primary/Secondary Circuit Malfunction" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x011E7B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0117 - Engine Coolant Temperature Circuit Low Input" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011E87">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0118 - Engine Coolant Temperature Circuit High Input" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011E93">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0112 - Intake Air Temperature Circuit Low Input" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011E9F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0113 - Intake Air Temperature Circuit High Input" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011EAB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0127 - Intake Air Temperature Too High" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011EB7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0454 [1/3]" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x011EC3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0181 [1/2] - Fuel Temperature Sensor A Circuit Range/Performance" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011ECF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0182 - Fuel Temperature Sensor A Circuit Low Input" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011EDB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0183 - Fuel Temperature Sensor A Circuit High Input" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011EE7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0462 - Fuel Level Sensor Circuit Low Input" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x011EF3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0463 - Fuel Level Sensor Circuit High Input" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x011EFF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0444 - Evaporative Emission Control System Purge Control Valve Circuit Open" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x011F0B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0445 - Evaporative Emission Control System Purge Control Valve Circuit Shorted" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x011F17">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0128 [1/2] - Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011F23">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0172 - System too Rich (Bank 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011F2F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0171 - System too Lean (Bank 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011F3B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0175 - System too Rich (Bank 2)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011F47">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0174 - System too Lean (Bank 2)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011F53">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0011 [1/2] - 'A' Camshaft Position - Timing Over-Advanced or System Performance (Bank 1)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x011F5F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0021 [1/2] - 'A' Camshaft Position - Timing Over-Advanced or System Performance (Bank 2)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x011F6B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0014 - B Camshaft Position - Timing Over-Advanced or System Performance (Bank 1)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x011F77">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0024 - B Camshaft Position - Timing Over-Advanced or System Performance (Bank 2)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x011F83">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0106 [2/2]" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011F8F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0107" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011F9B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0108" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x011FA7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0452 - Evaporative Emission Control System Pressure Sensor Low Input" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x011FB3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0453 - Evaporative Emission Control System Pressure Sensor High Input" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x011FBF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0441 - Evaporative Emission Control System Incorrect Purge Flow" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x011FCB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0447 - Evaporative Emission Control System Vent Control Circuit Open" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x011FD7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0456 [1/2] - Evaporative Emission Control System Leak Detected (very small leak)" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x011FE3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1456 - EVAP Control System" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x011FEF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0442 - Evaporative Emission Control System Leak Detected (small leak)" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x011FFB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1442 - Evaporative emission (EVAP) canister purge system – small leak" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x012007">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0197" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012013">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0198" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01201F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2123 - Accelerator Pedal Position Sensor" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x01202B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2122 - Accelerator Pedal Position Sensor" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x012037">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2128 - Accelerator Pedal Position Sensor 2" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x012043">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2127 - Accelerator Pedal Position Sensor 2" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x01204F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2138 - Accelerator Pedal Position Sensor" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x01205B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0196 [1/2]" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012067">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0456 [2/2] - Evaporative Emission Control System Leak Detected (very small leak)" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x012073">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0643 - Sensor Power Supply" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x01207F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0223 - Throttle/Pedal Position Sensor/Switch B Circuit High Input" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x01208B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0222 - Throttle/Pedal Position Sensor/Switch B Circuit Low Input" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x012097">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0123 - Throttle/Petal Position Sensor/Switch A Circuit High Input" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0120A3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0122 - Throttle/Petal Position Sensor/Switch A Circuit Low Input" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0120AF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2135 - Throttle Position Sensor" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x0120BB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1225 - Closed Throttle Position Learning" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x0120C7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1226 - Closed Throttle Position Learning" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x0120D3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2100 - Throttle Control Motor Relay" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x0120DF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2103 - Throttle Control Motor Relay" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x0120EB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2118 - Throttle Control Motor" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x0120F7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1290 - Throttle control motor relay – voltage low" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x012103">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1236 - Throttle control motor – short circuit" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x01210F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0133 [1/4] - O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01211B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0133 [2/4] - O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012127">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0153 [1/4] - O2 Sensor Circuit Slow Response (Bank 2 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012133">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0153 [2/4] - O2 Sensor Circuit Slow Response (Bank 2 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01213F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0031 - Heated O2 Sensor Heater Control Circuit Low (Bank 1 Sensor 1)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x01214B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0032 - Heated O2 Sensor Heater Control Circuit High (Bank 1 Sensor 1)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012157">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0051 - Heated O2 Sensor Heater Control Circuit Low (Bank 2 Sensor 1)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012163">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0052 - Heated O2 Sensor Heater Control Circuit High (Bank 2 Sensor 1)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x01216F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0133 [3/4] - O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01217B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0133 [4/4] - O2 Sensor Circuit Slow Response (Bank 1 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012187">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0153 [3/4] - O2 Sensor Circuit Slow Response (Bank 2 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012193">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0153 [4/4] - O2 Sensor Circuit Slow Response (Bank 2 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01219F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1234 - Throttle motor position sensor – learning problem, voltage low, bank 2" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x0121AB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1235 - Throttle motor position sensor – learning problem, bank 2" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x0121B7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0775 - Pressure Control Solenoid 'B'" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x0121C3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0795 - Pressure Control Solenoid 'C'" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x0121CF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0711 - Transmission Fluid Temperature Sensor Circuit Range/Performance" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x0121DB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0735 - Gear 5 Incorrect ratio" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x0121E7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0780 - Shift Malfunction" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x0121F3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0729" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x0121FF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2133" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x01220B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2132" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x012217">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0228" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x012223">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0227" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x01222F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1239 - Throttle position (TP) – performance" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x01223B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1557" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x012247">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1556" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x012253">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1554 - Battery Current Sensor Circuit Performance" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x01225F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1553 - Battery Current Sensor Circuit Performance" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x01226B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1552 - Battery Current Sensor Circuit High Input" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x012277">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1551 - Battery Current Sensor Circuit Low Input" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x012283">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1550 - Battery Current Sensor Circuit Range/Performance" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x01228F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0454 [2/3]" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x01229B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0607 [3/5]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0122A7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0607 [4/5]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0122B3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1233 [2/2] - Electronic throttle control – performance" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x0122BF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1238 [1/3] - Throttle control motor – malfunction" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x0122CB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1238 [2/3] - Throttle control motor – malfunction" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x0122D7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1238 [3/3] - Throttle control motor – malfunction" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x0122E3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [17/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0122EF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P159F" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x0122FB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0150 [2/2] - O2 Sensor Circuit Malfunction (Bank 2 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012307">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0130 [2/2] - O2 Sensor Circuit Malfunction (Bank 1 Sensor 1)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012313">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1650 [1/2]" category="Diagnostic Trouble Codes//P16xx" storagetype="uint8" userlevel="3" storageaddress="0x01231F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0236" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x01232B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0240" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x012337">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0235" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x012343">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0238 [1/2]" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x01234F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0239" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x01235B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0242 [1/2]" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x012367">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1334" category="Diagnostic Trouble Codes//P13xx" storagetype="uint8" userlevel="3" storageaddress="0x012373">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0234" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x01237F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1263" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x01238B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2263" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x012397">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0097 - Intake Air Temperature Sensor 2 Circuit Low Bank 1" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0123A3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0098 - Intake Air Temperature Sensor 2 Circuit High Bank 1" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0123AF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0116 [1/2]" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0123BB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U0164" category="Diagnostic Trouble Codes//U01xx" storagetype="uint8" userlevel="3" storageaddress="0x0123C7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U0140 - Lost Communication With Body Control Module" category="Diagnostic Trouble Codes//U01xx" storagetype="uint8" userlevel="3" storageaddress="0x0123D3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U0101 [1/2] - Lost Communication With TCM" category="Diagnostic Trouble Codes//U01xx" storagetype="uint8" userlevel="3" storageaddress="0x0123DF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U0293 [1/2]" category="Diagnostic Trouble Codes//U02xx" storagetype="uint8" userlevel="3" storageaddress="0x0123EB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U0101 [2/2] - Lost Communication With TCM" category="Diagnostic Trouble Codes//U01xx" storagetype="uint8" userlevel="3" storageaddress="0x0123F7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0139 [2/2] - O2 Sensor Circuit Slow Response (Bank 1 Sensor 2)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012403">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0159 [2/2] - O2 Sensor Circuit Slow Response (Bank 2 Sensor 2)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01240F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [18/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x01241B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [19/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x012427">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0820 [1/2]" category="Diagnostic Trouble Codes//P08xx" storagetype="uint8" userlevel="3" storageaddress="0x012433">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0820 [2/2]" category="Diagnostic Trouble Codes//P08xx" storagetype="uint8" userlevel="3" storageaddress="0x01243F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2765" category="Diagnostic Trouble Codes//P27xx" storagetype="uint8" userlevel="3" storageaddress="0x01244B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0830 [1/2]" category="Diagnostic Trouble Codes//P08xx" storagetype="uint8" userlevel="3" storageaddress="0x012457">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0830 [2/2]" category="Diagnostic Trouble Codes//P08xx" storagetype="uint8" userlevel="3" storageaddress="0x012463">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0833 [1/2]" category="Diagnostic Trouble Codes//P08xx" storagetype="uint8" userlevel="3" storageaddress="0x01246F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2713" category="Diagnostic Trouble Codes//P27xx" storagetype="uint8" userlevel="3" storageaddress="0x01247B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2722" category="Diagnostic Trouble Codes//P27xx" storagetype="uint8" userlevel="3" storageaddress="0x012487">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2731" category="Diagnostic Trouble Codes//P27xx" storagetype="uint8" userlevel="3" storageaddress="0x012493">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2807" category="Diagnostic Trouble Codes//P28xx" storagetype="uint8" userlevel="3" storageaddress="0x01249F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0730" category="Diagnostic Trouble Codes//P07xx" storagetype="uint8" userlevel="3" storageaddress="0x0124AB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P062B [4/4]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0124B7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P062E" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0124C3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0088 [1/2] - Fuel Rail/System Pressure - Too High Bank 1" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0124CF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0087 [1/3] - Fuel Rail/System Pressure - Too Low Bank 1" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0124DB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0833 [2/2]" category="Diagnostic Trouble Codes//P08xx" storagetype="uint8" userlevel="3" storageaddress="0x0124E7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0193" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0124F3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0192" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0124FF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0191" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01250B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0454 [3/3]" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x012517">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0520" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x012523">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0524" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x01252F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P050B" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x01253B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P050A" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x012547">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P050E" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x012553">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P015D" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01255F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P015B" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01256B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P015C" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012577">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P015A" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012583">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P014F" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01258F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P014D" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01259B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P014E" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0125A7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P014C" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0125B3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P011C [1/3]" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0125BF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P011C [2/3]" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0125CB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0088 [2/2] - Fuel Rail/System Pressure - Too High Bank 1" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0125D7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0087 [2/3] - Fuel Rail/System Pressure - Too Low Bank 1" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0125E3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0087 [3/3] - Fuel Rail/System Pressure - Too Low Bank 1" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0125EF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1423" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x0125FB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1424" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x012607">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0605 [3/5] - Internal Control Module Read Only Memory (ROM) Error" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x012613">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0605 [4/5] - Internal Control Module Read Only Memory (ROM) Error" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x01261F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0605 [5/5] - Internal Control Module Read Only Memory (ROM) Error" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x01262B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1512" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x012637">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1706 - Park/neutral position (PNP) switch – circuit malfunction" category="Diagnostic Trouble Codes//P17xx" storagetype="uint8" userlevel="3" storageaddress="0x012643">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0611" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x01264F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0101 [2/3] - Mass or Volume Air Flow Circuit Range/Performance Problem" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01265B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P010B [1/2]" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012667">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0101 [3/3] - Mass or Volume Air Flow Circuit Range/Performance Problem" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012673">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P010B [2/2]" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01267F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1197 [1/2] - Low Input From Fuel Level Sensor" category="Diagnostic Trouble Codes//P11xx" storagetype="uint8" userlevel="3" storageaddress="0x01268B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1197 [2/2] - Low Input From Fuel Level Sensor" category="Diagnostic Trouble Codes//P11xx" storagetype="uint8" userlevel="3" storageaddress="0x012697">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0607 [5/5]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0126A3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0385" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x0126AF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0A8F" category="Diagnostic Trouble Codes//P0Axx" storagetype="uint8" userlevel="3" storageaddress="0x0126BB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0A1E [1/2]" category="Diagnostic Trouble Codes//P0Axx" storagetype="uint8" userlevel="3" storageaddress="0x0126C7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0A1E [2/2]" category="Diagnostic Trouble Codes//P0Axx" storagetype="uint8" userlevel="3" storageaddress="0x0126D3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0620" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0126DF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P065B" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0126EB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0096 - Intake Air Temperature Sensor 2 Circuit Range/Performance Bank 1" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0126F7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U1044 - Engine Communication Circuit" category="Diagnostic Trouble Codes//U10xx" storagetype="uint8" userlevel="3" storageaddress="0x012703">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U1040 - Lost Communication With Electronic Brake Control Module" category="Diagnostic Trouble Codes//U10xx" storagetype="uint8" userlevel="3" storageaddress="0x01270F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0128 [2/2] - Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01271B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1577 [1/2]" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x012727">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1576 [1/2]" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x012733">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1575 [1/2]" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x01273F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1650 [2/2]" category="Diagnostic Trouble Codes//P16xx" storagetype="uint8" userlevel="3" storageaddress="0x01274B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0196 [2/2]" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012757">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0181 [2/2] - Fuel Temperature Sensor A Circuit Range/Performance" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012763">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0111" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01276F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0116 [2/2]" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01277B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P31A5" category="Diagnostic Trouble Codes//P31xx" storagetype="uint8" userlevel="3" storageaddress="0x012787">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U0293 [2/2]" category="Diagnostic Trouble Codes//U02xx" storagetype="uint8" userlevel="3" storageaddress="0x012793">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [20/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x01279F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [21/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x0127AB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U0122 - Lost Communication With Vehicle Dynamics Control Module" category="Diagnostic Trouble Codes//U01xx" storagetype="uint8" userlevel="3" storageaddress="0x0127B7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P219B" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x0127C3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P219A" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x0127CF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1656" category="Diagnostic Trouble Codes//P16xx" storagetype="uint8" userlevel="3" storageaddress="0x0127DB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1655" category="Diagnostic Trouble Codes//P16xx" storagetype="uint8" userlevel="3" storageaddress="0x0127E7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2610 [1/2]" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x0127F3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2610 [2/2]" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x0127FF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0021 [2/2] - 'A' Camshaft Position - Timing Over-Advanced or System Performance (Bank 2)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x01280B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0011 [2/2] - 'A' Camshaft Position - Timing Over-Advanced or System Performance (Bank 1)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012817">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P052D" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x012823">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P052C" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x01282F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P052B" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x01283B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P052A" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x012847">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P011C [3/3]" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012853">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1547" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x01285F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1546" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x01286B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="B1911" category="Diagnostic Trouble Codes//B19xx" storagetype="uint8" userlevel="3" storageaddress="0x012877">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="B1910" category="Diagnostic Trouble Codes//B19xx" storagetype="uint8" userlevel="3" storageaddress="0x012883">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0331" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x01288F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0326" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x01289B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1544" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x0128A7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1543" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x0128B3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1542" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x0128BF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1541" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x0128CB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1540" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x0128D7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2018" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x0128E3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2014 [2/2]" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x0128EF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2016" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x0128FB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2017" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x012907">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P059F" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x012913">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U0284 [1/3]" category="Diagnostic Trouble Codes//U02xx" storagetype="uint8" userlevel="3" storageaddress="0x01291F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U0284 [2/3]" category="Diagnostic Trouble Codes//U02xx" storagetype="uint8" userlevel="3" storageaddress="0x01292B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U0284 [3/3]" category="Diagnostic Trouble Codes//U02xx" storagetype="uint8" userlevel="3" storageaddress="0x012937">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2082 - Exhaust Gas Temperature Sensor Circuit Range/Performance Bank 2 Sensor 1" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x012943">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2080 - Exhaust Gas Temperature Sensor Circuit Range/Performance Bank 1 Sensor 1" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x01294F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0549" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x01295B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0546" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x012967">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0548" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x012973">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0545" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x01297F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0547" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x01298B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0544" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x012997">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2083 - Exhaust Gas Temperature Sensor Circuit Intermittent Bank 2 Sensor 1" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x0129A3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2081 - Exhaust Gas Temperature Sensor Circuit Intermittent Bank 1 Sensor 1" category="Diagnostic Trouble Codes//P20xx" storagetype="uint8" userlevel="3" storageaddress="0x0129AF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0237" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x0129BB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0241" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x0129C7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0238 [2/2]" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x0129D3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0242 [2/2]" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x0129DF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1564 [2/2] - ASCD Steering Switch" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x0129EB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P155D" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x0129F7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P155E" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x012A03">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P155F" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x012A0F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0141" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012A1B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0161" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x012A27">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0390 [1/3]" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x012A33">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0390 [2/3]" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x012A3F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0390 [3/3]" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x012A4B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0365 [1/3]" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x012A57">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0365 [2/3]" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x012A63">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0365 [3/3]" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x012A6F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1576 [2/2]" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x012A7B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1577 [2/2]" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x012A87">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1805 [2/2] - Brake Switch/Circuit 2" category="Diagnostic Trouble Codes//P18xx" storagetype="uint8" userlevel="3" storageaddress="0x012A93">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P1575 [2/2]" category="Diagnostic Trouble Codes//P15xx" storagetype="uint8" userlevel="3" storageaddress="0x012A9F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0046 [1/2] - Turbocharger/Supercharger Boost Control A Circuit Range/Performance" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012AAB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0046 [2/2] - Turbocharger/Supercharger Boost Control A Circuit Range/Performance" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012AB7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2563" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x012AC3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2565" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x012ACF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2564" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x012ADB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2562" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x012AE7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2566" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x012AF3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P004B [1/2] - Turbocharger/Supercharger Boost Control B Circuit Range/Performance" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012AFF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P004B [2/2] - Turbocharger/Supercharger Boost Control B Circuit Range/Performance" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012B0B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2587" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x012B17">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2589" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x012B23">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2588" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x012B2F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2586" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x012B3B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2590" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x012B47">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P06DA" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x012B53">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P06DB" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x012B5F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P26A3 [1/2]" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012B6B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2681" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012B77">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P26AB" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012B83">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P26A3 [2/2]" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012B8F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P26A5" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012B9B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P26A7" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012BA7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P26A6" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012BB3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0030 - HO2S Heater Control Circuit (Bank 1 Sensor 1)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012BBF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0050 - HO2S Heater Control Circuit Bank 2 Sensor 1" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012BCB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P00B4 - Radiator Coolant Temperature Sensor Circuit High" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012BD7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P00B3 - Radiator Coolant Temperature Sensor Circuit Low" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012BE3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0606 [22/22]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x012BEF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P119C" category="Diagnostic Trouble Codes//P11xx" storagetype="uint8" userlevel="3" storageaddress="0x012BFB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P119B" category="Diagnostic Trouble Codes//P11xx" storagetype="uint8" userlevel="3" storageaddress="0x012C07">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P119A" category="Diagnostic Trouble Codes//P11xx" storagetype="uint8" userlevel="3" storageaddress="0x012C13">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P25DF [1/2]" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x012C1F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P25E8 [1/2]" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x012C2B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P25DF [2/2]" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x012C37">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P25E8 [2/2]" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x012C43">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34AD" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012C4F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34B1" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012C5B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34AC" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012C67">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34B0" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012C73">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34A7" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012C7F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34AB" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012C8B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34A5" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012C97">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34A9" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012CA3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34A6" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012CAF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34AA" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012CBB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34A4" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012CC7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34A8" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012CD3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0010 [1/2] - A Camshaft Position Actuator Circuit (Bank 1)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012CDF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0020 [1/2] - A Camshaft Position Actuator Circuit (Bank 2)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012CEB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0010 [2/2] - A Camshaft Position Actuator Circuit (Bank 1)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012CF7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0020 [2/2] - A Camshaft Position Actuator Circuit (Bank 2)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x012D03">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [1/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012D0F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [1/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012D1B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [2/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012D27">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [2/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012D33">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [3/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012D3F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [3/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012D4B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [4/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012D57">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [4/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012D63">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [5/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012D6F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [5/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012D7B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [6/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012D87">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [6/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012D93">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [7/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012D9F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [7/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012DAB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [8/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012DB7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [8/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012DC3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2619" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012DCF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2617" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012DDB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2618" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012DE7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2614 [1/2]" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012DF3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P23E9 [1/2]" category="Diagnostic Trouble Codes//P23xx" storagetype="uint8" userlevel="3" storageaddress="0x012DFF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2614 [2/2]" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012E0B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P23E9 [2/2]" category="Diagnostic Trouble Codes//P23xx" storagetype="uint8" userlevel="3" storageaddress="0x012E17">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2615 [1/2]" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012E23">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P23EA [1/2]" category="Diagnostic Trouble Codes//P23xx" storagetype="uint8" userlevel="3" storageaddress="0x012E2F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2615 [2/2]" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012E3B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P23EA [2/2]" category="Diagnostic Trouble Codes//P23xx" storagetype="uint8" userlevel="3" storageaddress="0x012E47">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2616" category="Diagnostic Trouble Codes//P26xx" storagetype="uint8" userlevel="3" storageaddress="0x012E53">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P23EB" category="Diagnostic Trouble Codes//P23xx" storagetype="uint8" userlevel="3" storageaddress="0x012E5F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [9/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012E6B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [9/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012E77">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [10/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012E83">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [10/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012E8F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [11/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012E9B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [11/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012EA7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [12/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012EB3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [12/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012EBF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [13/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012ECB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [13/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012ED7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [14/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012EE3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [14/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012EEF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [15/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012EFB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [15/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012F07">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C4 [16/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012F13">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C5 [16/16]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012F1F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C8 [1/12]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012F2B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C8 [2/12]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012F37">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C8 [3/12]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012F43">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C8 [4/12]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012F4F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C8 [5/12]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012F5B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C8 [6/12]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012F67">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C8 [7/12]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012F73">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C8 [8/12]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012F7F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C8 [9/12]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012F8B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C8 [10/12]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012F97">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C8 [11/12]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012FA3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34C8 [12/12]" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x012FAF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0641 [1/2]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x012FBB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0641 [2/2]" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x012FC7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0335 [4/6] - Crankshaft Position Sensor A Circuit Malfunction" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x012FD3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0335 [5/6] - Crankshaft Position Sensor A Circuit Malfunction" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x012FDF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0335 [6/6] - Crankshaft Position Sensor A Circuit Malfunction" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x012FEB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0340 [3/6] - Camshaft Position Sensor Circuit Malfunction (Bank 1)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x012FF7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0345 [3/6] - Camshaft Position Sensor 'A' Circuit (Bank 2)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x013003">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0340 [4/6] - Camshaft Position Sensor Circuit Malfunction (Bank 1)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x01300F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0345 [4/6] - Camshaft Position Sensor 'A' Circuit (Bank 2)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x01301B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0340 [5/6] - Camshaft Position Sensor Circuit Malfunction (Bank 1)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x013027">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0345 [5/6] - Camshaft Position Sensor 'A' Circuit (Bank 2)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x013033">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0340 [6/6] - Camshaft Position Sensor Circuit Malfunction (Bank 1)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x01303F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0345 [6/6] - Camshaft Position Sensor 'A' Circuit (Bank 2)" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x01304B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U012E [1/2] - Lost Communication With Camshaft Position Control Module" category="Diagnostic Trouble Codes//U01xx" storagetype="uint8" userlevel="3" storageaddress="0x013057">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U012E [2/2] - Lost Communication With Camshaft Position Control Module" category="Diagnostic Trouble Codes//U01xx" storagetype="uint8" userlevel="3" storageaddress="0x013063">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U042F [1/2]" category="Diagnostic Trouble Codes//U04xx" storagetype="uint8" userlevel="3" storageaddress="0x01306F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U042F [2/2]" category="Diagnostic Trouble Codes//U04xx" storagetype="uint8" userlevel="3" storageaddress="0x01307B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P21A1" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x013087">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P21A0" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x013093">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P219F" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x01309F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P219E" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x0130AB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P219D" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x0130B7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P219C" category="Diagnostic Trouble Codes//P21xx" storagetype="uint8" userlevel="3" storageaddress="0x0130C3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0053 - HO2S Heater Resistance Bank 1 Sensor 1" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0130CF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0059 - HO2S Heater Resistance Bank 2 Sensor 1" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0130DB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="B1914" category="Diagnostic Trouble Codes//B19xx" storagetype="uint8" userlevel="3" storageaddress="0x0130E7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="B1913" category="Diagnostic Trouble Codes//B19xx" storagetype="uint8" userlevel="3" storageaddress="0x0130F3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="B1912" category="Diagnostic Trouble Codes//B19xx" storagetype="uint8" userlevel="3" storageaddress="0x0130FF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U1029 - Invalid Or Missing Data For Primary Id" category="Diagnostic Trouble Codes//U10xx" storagetype="uint8" userlevel="3" storageaddress="0x01310B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U1028 - Invalid Or Missing Data For Primary Id" category="Diagnostic Trouble Codes//U10xx" storagetype="uint8" userlevel="3" storageaddress="0x013117">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34AE" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x013123">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34B2" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x01312F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34AF" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x01313B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P34B3" category="Diagnostic Trouble Codes//P34xx" storagetype="uint8" userlevel="3" storageaddress="0x013147">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P00E0" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x013153">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P00E1" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x01315F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2578" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x01316B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2593" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x013177">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0603 [4/4] - Internal Control Module Keep Alive Memory (KAM) Error" category="Diagnostic Trouble Codes//P06xx" storagetype="uint8" userlevel="3" storageaddress="0x013183">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14A6" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x01318F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14AF" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x01319B">
+      <bit position="1" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14A7" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x0131A7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14B0" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x0131B3">
+      <bit position="1" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14A8" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x0131BF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14B1" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x0131CB">
+      <bit position="1" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P023B" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x0131D7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14A2" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x0131E3">
+      <bit position="1" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P023C" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x0131EF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14A3" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x0131FB">
+      <bit position="1" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14A4" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x013207">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14AD" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x013213">
+      <bit position="1" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14A5" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x01321F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14AE" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x01322B">
+      <bit position="1" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14A9" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x013237">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14B2" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x013243">
+      <bit position="1" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14AA" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x01324F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14B3" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x01325B">
+      <bit position="1" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14AB" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x013267">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14B4" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x013273">
+      <bit position="1" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14AC" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x01327F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P14B5" category="Diagnostic Trouble Codes//P14xx" storagetype="uint8" userlevel="3" storageaddress="0x01328B">
+      <bit position="1" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P00D2" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x013297">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P00D4" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0132A3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0136" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0132AF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0156" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0132BB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0138 - O2 Sensor Circuit High Voltage (Bank 1 Sensor 2)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0132C7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0158 - O2 Sensor Circuit High Voltage (Bank 2 Sensor 2)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0132D3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0137 - O2 Sensor Circuit Low Voltage (Bank 1 Sensor 2)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0132DF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0157 - O2 Sensor Circuit Low Voltage (Bank 2 Sensor 2)" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x0132EB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0037 [2/2] - Heated O2 Sensor Heater Control Circuit Low (Bank 1 Sensor 2)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x0132F7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0057 [2/2] - Heated O2 Sensor Heater Control Circuit Low (Bank 2 Sensor 2)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x013303">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0012 - A Camshaft Position - Timing Over-Retarded (Bank 1)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x01330F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0022 - A Camshaft Position - Timing Over-Retarded (Bank 2)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x01331B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0016 - Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor A)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x013327">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0018 - Crankshaft Position - Camshaft Position Correlation (Bank 2 Sensor A)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x013333">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0015 - B Camshaft Position - Timing Over-Retarded (Bank 1)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x01333F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0025 - B Camshaft Position - Timing Over-Retarded (Bank 2)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x01334B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0017 - Crankshaft Position - Camshaft Position Correlation (Bank 1 Sensor B)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x013357">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0019 - Crankshaft Position - Camshaft Position Correlation (Bank 2 Sensor B)" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x013363">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2253" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x01336F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2252" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x01337B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2251" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x013387">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2239" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x013393">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2238" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x01339F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2237" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x0133AB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2256" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x0133B7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2255" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x0133C3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2254" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x0133CF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2242" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x0133DB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2241" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x0133E7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2240" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x0133F3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U0146 - Lost Communication With Serial Data Gateway Module A" category="Diagnostic Trouble Codes//U01xx" storagetype="uint8" userlevel="3" storageaddress="0x0133FF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="U0155 - Lost Communication With Instrument Panel Cluster (IPC) Control Module" category="Diagnostic Trouble Codes//U01xx" storagetype="uint8" userlevel="3" storageaddress="0x01340B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P026B [1/2]" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x013417">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P026B [2/2]" category="Diagnostic Trouble Codes//P02xx" storagetype="uint8" userlevel="3" storageaddress="0x013423">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P126B [1/2]" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x01342F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P126B [2/2]" category="Diagnostic Trouble Codes//P12xx" storagetype="uint8" userlevel="3" storageaddress="0x01343B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2579" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x013447">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P00FE" category="Diagnostic Trouble Codes//P00xx" storagetype="uint8" userlevel="3" storageaddress="0x013453">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0451 [1/4] - Evaporative Emission Control System Pressure Sensor Range/Performance" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x01345F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0451 [2/4] - Evaporative Emission Control System Pressure Sensor Range/Performance" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x01346B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0451 [3/4] - Evaporative Emission Control System Pressure Sensor Range/Performance" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x013477">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0451 [4/4] - Evaporative Emission Control System Pressure Sensor Range/Performance" category="Diagnostic Trouble Codes//P04xx" storagetype="uint8" userlevel="3" storageaddress="0x013483">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="C053C" category="Diagnostic Trouble Codes//C05xx" storagetype="uint8" userlevel="3" storageaddress="0x01348F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P033B" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x01349B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P032B" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x0134A7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0315" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x0134B3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P032C" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x0134BF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P032D" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x0134CB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P033C" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x0134D7">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P033D" category="Diagnostic Trouble Codes//P03xx" storagetype="uint8" userlevel="3" storageaddress="0x0134E3">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2297 [1/2]" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x0134EF">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2298 [1/2]" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x0134FB">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2297 [2/2]" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x013507">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2298 [2/2]" category="Diagnostic Trouble Codes//P22xx" storagetype="uint8" userlevel="3" storageaddress="0x013513">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P01F0" category="Diagnostic Trouble Codes//P01xx" storagetype="uint8" userlevel="3" storageaddress="0x01351F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P112B" category="Diagnostic Trouble Codes//P11xx" storagetype="uint8" userlevel="3" storageaddress="0x01352B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2581" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x013537">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2596" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x013543">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2580" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x01354F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P2595" category="Diagnostic Trouble Codes//P25xx" storagetype="uint8" userlevel="3" storageaddress="0x01355B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0532" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x013567">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0533" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x013573">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0531 [1/2]" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x01357F">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
+    <table type="BitwiseSwitch" name="P0531 [2/2]" category="Diagnostic Trouble Codes//P05xx" storagetype="uint8" userlevel="3" storageaddress="0x01358B">
+      <bit position="0" name="Accept diagnostic results" />
+    </table>
   </rom>
   <scalingbase name="Driver Thermal Protection Torque Ceiling Scaling" units="N m" expression="x" to_byte="x" format="0.00" fineincrement="1" coarseincrement="1" system="Universal" />
   <scalingbase name="Driver Thermal RPM Scaling" units="RPM" expression="x" to_byte="x" format="0" fineincrement="1" coarseincrement="1" system="Universal" />

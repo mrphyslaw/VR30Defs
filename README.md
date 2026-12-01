@@ -1,8 +1,8 @@
 # VR30Defs
 
-RomRaider definitions for Nissan and Infiniti VR30DDTT ECUs. Each candidate XML covers one CALID.
+RomRaider definitions for Nissan and Infiniti VR30DDTT ECUs. Each XML includes 75 calibration tables and the diagnostic trouble code (DTC) records for one CALID.
 
-[Download the definitions and checksum companion](https://github.com/mrphyslaw/VR30Defs/releases/tag/v0.1.0-rc.1)
+[Download the definitions and checksum companion](https://github.com/mrphyslaw/VR30Defs/releases)
 
 ## How to use
 
