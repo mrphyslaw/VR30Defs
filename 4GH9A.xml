@@ -63,7 +63,7 @@
       <endian>Big</endian>
       <flashmethod>Nisprog</flashmethod>
       <filesize>2048kb</filesize>
-      <author>VR30 reverse engineering contributors</author>
+      <author>mrphyslaw</author>
       <version>VR30Defs 0.1.0-rc.1</version>
     </romid>
     <checksum type="ChecksumNissanSH72533Add16Xor32Sum32" path="/checksum_classes/" start="0x010400" end="0x200000" sumloc="0x010400" programstart="0x080000" secondarysumloc="0x080000" stdstart="0x010404" stdsumloc="0x010898" xorloc="0x01088C" />
